@@ -1,0 +1,9 @@
+# Derleme ve IDE dosyalari
+*.o
+*.exe
+*.dll
+Makefile.win
+LabirentProjesi.layout
+
+# Calisma sirasinda uretilen cikti
+sonuclar.csv
